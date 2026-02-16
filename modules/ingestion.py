@@ -328,9 +328,10 @@ def _ingest_multisheet_excel(xl: pd.ExcelFile, sheet_names: list, source: str) -
     result_data = {"income": None, "balance": None, "cashflow": None}
     all_years = set()
 
-    # Score every sheet against every statement type
+
     sheet_scores = {}
     raw_dfs = {}
+
 
     for sname in sheet_names:
         try:
